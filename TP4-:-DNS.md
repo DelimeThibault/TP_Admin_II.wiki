@@ -1,6 +1,6 @@
 # TP4 : DNS
 
-Nom de domaine : l1-11.ephec-ti.be
+**Nom de domaine : l1-11.ephec-ti.be**
 
 ### named.conf
 
