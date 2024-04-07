@@ -36,8 +36,8 @@ $TTL    86400
                                 604800          ; expire
                                 86400           ; minimum TTL
                                 )
-l1-11.ephec-ti.be.	IN      NS      ns.l1-11.ephec-ti.be.
-ns.l1-11.ephec-ti.be.	IN      A       54.37.14.39
+                	IN      NS      ns.l1-11.ephec-ti.be.
+                   	IN      A       54.37.14.39
 ns			IN      A       54.37.14.39
 www			IN	A	54.37.14.39
 ```
